@@ -1,0 +1,27 @@
+﻿# Modeles et checkpoints (trop lourds)
+Model/
+*.pth
+*.pth.tar
+*.tar
+
+# Datasets et images (trop lourds, regenerables)
+archive/
+emotion_dataset/
+emotion_dataset_cvd/
+
+# Resultats generes
+results/
+
+# Fichiers Python temporaires
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Fichiers systeme
+.DS_Store
+Thumbs.db
