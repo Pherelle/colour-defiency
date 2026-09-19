@@ -25,3 +25,4 @@ env/
 # Fichiers systeme
 .DS_Store
 Thumbs.db
+*.npz 
