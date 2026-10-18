@@ -1,0 +1,13 @@
+network,accuracy,acc_std,f1_macro,f1_std
+clip_ViT-B-16 red-green,0.568,0.016,0.565,0.015
+clip_ViT-B-16 trichromat,0.56,0.012,0.557,0.012
+clip_RN50 red-green,0.545,0.015,0.541,0.015
+clip_RN50 monochromat,0.54,0.011,0.537,0.011
+clip_ViT-B-16 yellow-blue,0.539,0.011,0.535,0.012
+imagenet_resnet50 yellow-blue,0.536,0.015,0.536,0.015
+clip_RN50 trichromat,0.534,0.008,0.53,0.008
+clip_RN50 yellow-blue,0.529,0.015,0.524,0.014
+imagenet_resnet50 red-green,0.528,0.012,0.528,0.011
+imagenet_resnet50 trichromat,0.526,0.011,0.526,0.01
+imagenet_resnet50 monochromat,0.525,0.009,0.526,0.009
+clip_ViT-B-16 monochromat,0.49,0.019,0.483,0.019
