@@ -1,0 +1,72 @@
+{
+  "new:trichromat": {
+    "vision_type": "trichromat",
+    "output_dir": "./logs/vit_b16_90epochs_no_colour_aug_trichromat",
+    "epoch": 89,
+    "weight_md5": "b06d9df42bd75bf617ca58ecdc03eff8",
+    "file_md5": "aa06b2eb1c282766d9fd77fb4661d0c1"
+  },
+  "new:dichromat_red-green": {
+    "vision_type": "red-green",
+    "output_dir": "./logs/vit_b16_90epochs_no_colour_aug_dichromat_rg",
+    "epoch": 89,
+    "weight_md5": "4055403f4ba2fbfa29af2f9ad904acbf",
+    "file_md5": "a1c4b50cec60423f1cd78f59d41243ab"
+  },
+  "new:dichromat_yellow-blue": {
+    "vision_type": "yellow-blue",
+    "output_dir": "./logs/vit_b16_90epochs_no_colour_aug_dichromat_yb",
+    "epoch": 89,
+    "weight_md5": "cea5c7171af80d7ece5db4c1a15415b3",
+    "file_md5": "4ee777fb7b0211487b44755e4eb77e49"
+  },
+  "new:dichromat_yellow-blue-instance02": {
+    "vision_type": "yellow-blue",
+    "output_dir": "./logs/vit_b16_90epochs_no_colour_aug_dichromat_rg",
+    "epoch": 89,
+    "weight_md5": "8ebcd01c51db97b1afb273d12cf1769d",
+    "file_md5": "8e1f5c2d66f8e10d608e620c2037478c"
+  },
+  "new:monochromat": {
+    "vision_type": "monochromat",
+    "output_dir": "./logs/vit_b16_90epochs_no_colour_aug_monochromat",
+    "epoch": 89,
+    "weight_md5": "a55b5c1d3fc763d52a84ae97e28dc9d8",
+    "file_md5": "c7be3f15e10f056de141952afbaab184"
+  },
+  "new:monochromat-instance02": {
+    "vision_type": "monochromat",
+    "output_dir": "./logs/vit_b16_90epochs_no_colour_aug",
+    "epoch": 89,
+    "weight_md5": "f8b4b2815a930d136740d8bda4973399",
+    "file_md5": "3709e28aa664f52b5680859711386091"
+  },
+  "old:trichromat": {
+    "vision_type": "monochromat",
+    "output_dir": "./logs/vit_b16_90epochs_no_colour_aug",
+    "epoch": 89,
+    "weight_md5": "f8b4b2815a930d136740d8bda4973399",
+    "file_md5": "3709e28aa664f52b5680859711386091"
+  },
+  "old:dichromat_red-green": {
+    "vision_type": "yellow-blue",
+    "output_dir": "./logs/vit_b16_90epochs_no_colour_aug_dichromat_rg",
+    "epoch": 89,
+    "weight_md5": "8ebcd01c51db97b1afb273d12cf1769d",
+    "file_md5": "8e1f5c2d66f8e10d608e620c2037478c"
+  },
+  "old:dichromat_yellow-blue": {
+    "vision_type": "yellow-blue",
+    "output_dir": "./logs/vit_b16_90epochs_no_colour_aug_dichromat_yb",
+    "epoch": 89,
+    "weight_md5": "cea5c7171af80d7ece5db4c1a15415b3",
+    "file_md5": "4ee777fb7b0211487b44755e4eb77e49"
+  },
+  "old:monochromat": {
+    "vision_type": "monochromat",
+    "output_dir": "./logs/vit_b16_90epochs_no_colour_aug_monochromat",
+    "epoch": 89,
+    "weight_md5": "a55b5c1d3fc763d52a84ae97e28dc9d8",
+    "file_md5": "c7be3f15e10f056de141952afbaab184"
+  }
+}
