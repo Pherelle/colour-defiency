@@ -1,0 +1,13 @@
+layer,condition,dim,accuracy,acc_std,f1_macro
+layer1,trichromat,256,0.511,0.016,0.507
+layer3,trichromat,1024,0.607,0.016,0.606
+layer4,trichromat,2048,0.526,0.011,0.526
+layer1,red-green,256,0.514,0.018,0.511
+layer3,red-green,1024,0.608,0.012,0.607
+layer4,red-green,2048,0.528,0.012,0.528
+layer1,yellow-blue,256,0.506,0.02,0.501
+layer3,yellow-blue,1024,0.613,0.006,0.611
+layer4,yellow-blue,2048,0.536,0.015,0.536
+layer1,monochromat,256,0.496,0.016,0.491
+layer3,monochromat,1024,0.602,0.009,0.601
+layer4,monochromat,2048,0.525,0.009,0.526

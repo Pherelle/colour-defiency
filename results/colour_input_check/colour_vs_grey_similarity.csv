@@ -1,0 +1,17 @@
+mean_cosine,top1_agreement,network,condition
+0.9133533507585525,0.4,ImageNet ResNet50,trichromat
+0.9324083292484283,0.54,ImageNet ResNet50,red-green
+0.9122112235426902,0.455,ImageNet ResNet50,yellow-blue
+0.8557714477181435,0.3,ImageNet ResNet50,monochromat
+0.6020170423388481,0.275,ImageNet ViT-B/16,trichromat
+0.6220147231221199,0.32,ImageNet ViT-B/16,red-green
+0.4524964018166065,0.13,ImageNet ViT-B/16,yellow-blue
+0.2102651877142489,0.06,ImageNet ViT-B/16,monochromat
+0.8478906038403511,,CLIP RN50,trichromat
+0.8828194868564606,,CLIP RN50,red-green
+0.8555528266727924,,CLIP RN50,yellow-blue
+0.9937579101324081,,CLIP RN50,monochromat
+0.7865934041142464,,CLIP ViT-B/16,trichromat
+0.8368991908431053,,CLIP ViT-B/16,red-green
+0.6816148806363345,,CLIP ViT-B/16,yellow-blue
+0.5755169142782688,,CLIP ViT-B/16,monochromat

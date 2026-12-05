@@ -1,0 +1,9 @@
+condition,layer,compare,acc_instance01,acc_instance02,acc_gap,instance01_only_correct,instance02_only_correct,p_value,p_bonferroni,significant
+yellow-blue,b3,yellow-blue (instance01) vs yellow-blue-instance02,0.502,0.486,-0.016,1498,1338,0.0028230134948629745,0.022584107958903796,True
+yellow-blue,b6,yellow-blue (instance01) vs yellow-blue-instance02,0.552,0.556,0.004,1412,1452,0.4661611716141344,1.0,False
+yellow-blue,b9,yellow-blue (instance01) vs yellow-blue-instance02,0.556,0.535,-0.021,1639,1425,0.00011838385828735716,0.0009470708662988572,True
+yellow-blue,b12,yellow-blue (instance01) vs yellow-blue-instance02,0.543,0.521,-0.022,1699,1476,8.101845025133362e-05,0.0006481476020106689,True
+monochromat,b3,monochromat (instance01) vs monochromat-instance02,0.445,0.433,-0.012,1386,1269,0.02435084981244094,0.19480679849952753,False
+monochromat,b6,monochromat (instance01) vs monochromat-instance02,0.467,0.458,-0.009,1520,1431,0.10522989437018997,0.8418391549615197,False
+monochromat,b9,monochromat (instance01) vs monochromat-instance02,0.46,0.452,-0.008,1614,1532,0.14869132349617586,1.0,False
+monochromat,b12,monochromat (instance01) vs monochromat-instance02,0.438,0.44,0.003,1550,1576,0.6547793827548603,1.0,False

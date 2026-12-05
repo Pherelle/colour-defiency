@@ -1,0 +1,19 @@
+level,architecture,condition,spearman_rho,p_value
+emotion (5x5),imagenet_resnet50,red-green,1.0,0.0
+emotion (5x5),imagenet_resnet50,yellow-blue,0.7818,0.0075
+emotion (5x5),imagenet_resnet50,monochromat,0.8667,0.0012
+emotion (5x5),clip_RN50,red-green,0.9879,0.0
+emotion (5x5),clip_RN50,yellow-blue,0.9394,0.0001
+emotion (5x5),clip_RN50,monochromat,0.9636,0.0
+emotion (5x5),clip_ViT-B-16,red-green,0.9758,0.0
+emotion (5x5),clip_ViT-B-16,yellow-blue,0.9879,0.0
+emotion (5x5),clip_ViT-B-16,monochromat,0.9879,0.0
+image (500x500),imagenet_resnet50,red-green,0.8249,0.0
+image (500x500),imagenet_resnet50,yellow-blue,0.8185,0.0
+image (500x500),imagenet_resnet50,monochromat,0.7783,0.0
+image (500x500),clip_RN50,red-green,0.7614,0.0
+image (500x500),clip_RN50,yellow-blue,0.7625,0.0
+image (500x500),clip_RN50,monochromat,0.7168,0.0
+image (500x500),clip_ViT-B-16,red-green,0.7246,0.0
+image (500x500),clip_ViT-B-16,yellow-blue,0.7386,0.0
+image (500x500),clip_ViT-B-16,monochromat,0.6634,0.0

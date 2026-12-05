@@ -1,0 +1,13 @@
+network,readout,condition,accuracy_grey_input,confidence,accuracy_colour_input_before
+imagenet_vit_b16,b12_cls,trichromat,0.543,0.498,0.546
+imagenet_vit_b16,fc,trichromat,0.545,0.496,
+imagenet_vit_b16,b12_cls,monochromat,0.574,0.537,0.438
+imagenet_vit_b16,fc,monochromat,0.575,0.532,
+clip_ViT-B-16,emb,trichromat,0.558,0.453,0.56
+clip_ViT-B-16,emb,monochromat,0.563,0.470,0.49
+imagenet_resnet50,layer4,trichromat,0.520,0.512,0.526
+imagenet_resnet50,fc,trichromat,0.542,0.474,
+imagenet_resnet50,layer4,monochromat,0.522,0.516,0.525
+imagenet_resnet50,fc,monochromat,0.557,0.487,
+clip_RN50,emb,trichromat,0.532,0.430,0.534
+clip_RN50,emb,monochromat,0.534,0.440,0.54

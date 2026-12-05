@@ -1,0 +1,17 @@
+network,condition,gradcam_vs_occlusion,gradcam_vs_ig,occlusion_vs_ig
+CLIP RN50,monochromat,0.09,0.09,0.17
+CLIP RN50,red-green,0.13,0.12,0.22
+CLIP RN50,trichromat,0.06,0.12,0.14
+CLIP RN50,yellow-blue,0.11,0.12,0.24
+CLIP ViT-B/16,monochromat,0.02,-0.01,0.14
+CLIP ViT-B/16,red-green,-0.15,0.02,0.07
+CLIP ViT-B/16,trichromat,0.07,-0.08,0.1
+CLIP ViT-B/16,yellow-blue,-0.04,-0.06,0.01
+ImageNet ResNet50,monochromat,0.07,0.05,0.08
+ImageNet ResNet50,red-green,0.13,0.06,0.06
+ImageNet ResNet50,trichromat,0.11,0.01,0.09
+ImageNet ResNet50,yellow-blue,0.03,0.04,0.11
+ImageNet ViT-B/16,monochromat,0.04,-0.14,0.04
+ImageNet ViT-B/16,red-green,0.04,-0.01,0.06
+ImageNet ViT-B/16,trichromat,-0.01,0.06,0.12
+ImageNet ViT-B/16,yellow-blue,-0.02,-0.0,0.1

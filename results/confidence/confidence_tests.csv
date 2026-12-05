@@ -1,0 +1,13 @@
+network,comparison,conf_trichromat,conf_other,mean_difference,p_value,p_bonferroni,significant
+ImageNet ResNet50,trichromat vs red-green,0.518,0.519,0.0,0.8692847086056381,1.0,False
+ImageNet ResNet50,trichromat vs yellow-blue,0.518,0.525,0.007,0.21690080862791095,1.0,False
+ImageNet ResNet50,trichromat vs monochromat,0.518,0.518,-0.001,0.9628217349673608,1.0,False
+ImageNet ViT-B/16,trichromat vs red-green,0.498,0.499,0.001,0.8012273872499689,1.0,False
+ImageNet ViT-B/16,trichromat vs yellow-blue,0.498,0.494,-0.004,0.14127329216966408,1.0,False
+ImageNet ViT-B/16,trichromat vs monochromat,0.498,0.39,-0.108,2.102024904892453e-176,2.522429885870944e-175,True
+CLIP RN50,trichromat vs red-green,0.431,0.446,0.014,5.933908019092841e-13,7.1206896229114096e-12,True
+CLIP RN50,trichromat vs yellow-blue,0.431,0.434,0.003,0.2257053673054561,1.0,False
+CLIP RN50,trichromat vs monochromat,0.431,0.44,0.009,0.0003601690352727368,0.004322028423272842,True
+CLIP ViT-B/16,trichromat vs red-green,0.455,0.459,0.004,0.0030888823543724487,0.03706658825246938,True
+CLIP ViT-B/16,trichromat vs yellow-blue,0.455,0.428,-0.027,3.6678515986330794e-30,4.4014219183596956e-29,True
+CLIP ViT-B/16,trichromat vs monochromat,0.455,0.386,-0.069,8.389252830724061e-191,1.0067103396868873e-189,True

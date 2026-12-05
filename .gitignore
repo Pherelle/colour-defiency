@@ -8,9 +8,13 @@ Model/
 archive/
 emotion_dataset/
 emotion_dataset_cvd/
+emotion_dataset_conditions/
 
-# Resultats generes
-results/
+# Features mises en cache (trop lourds, regenerables)
+features/
+features_probe/
+features_probe_layers/
+features_layers_v2/
 
 # Fichiers Python temporaires
 __pycache__/
@@ -25,4 +29,4 @@ env/
 # Fichiers systeme
 .DS_Store
 Thumbs.db
-*.npz 
+*.npz

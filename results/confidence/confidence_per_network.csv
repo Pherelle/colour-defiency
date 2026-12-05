@@ -1,0 +1,17 @@
+network,condition,accuracy,conf_correct,conf_correct_sd,conf_winner
+ImageNet ResNet50,trichromat,0.526,0.518,0.437,0.878
+ImageNet ResNet50,red-green,0.528,0.519,0.438,0.879
+ImageNet ResNet50,yellow-blue,0.536,0.525,0.44,0.882
+ImageNet ResNet50,monochromat,0.525,0.518,0.44,0.882
+ImageNet ViT-B/16,trichromat,0.546,0.498,0.352,0.711
+ImageNet ViT-B/16,red-green,0.547,0.499,0.35,0.713
+ImageNet ViT-B/16,yellow-blue,0.543,0.494,0.347,0.706
+ImageNet ViT-B/16,monochromat,0.438,0.39,0.308,0.603
+CLIP RN50,trichromat,0.534,0.431,0.273,0.548
+CLIP RN50,red-green,0.545,0.446,0.28,0.561
+CLIP RN50,yellow-blue,0.529,0.434,0.276,0.553
+CLIP RN50,monochromat,0.54,0.44,0.279,0.557
+CLIP ViT-B/16,trichromat,0.56,0.455,0.275,0.568
+CLIP ViT-B/16,red-green,0.568,0.459,0.278,0.576
+CLIP ViT-B/16,yellow-blue,0.539,0.428,0.262,0.547
+CLIP ViT-B/16,monochromat,0.49,0.386,0.245,0.503

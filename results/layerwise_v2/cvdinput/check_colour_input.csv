@@ -1,0 +1,17 @@
+network,condition,cosine_own,cosine_gray,same_class_own,same_class_gray
+ImageNet ResNet50,trichromat,1.0,0.9151,1.0,0.535
+ImageNet ResNet50,red-green,0.981,0.9301,0.72,0.555
+ImageNet ResNet50,yellow-blue,0.9538,0.9123,0.6,0.405
+ImageNet ResNet50,monochromat,0.8479,0.8479,0.29,0.29
+ImageNet ViT-B/16,trichromat,1.0,0.6046,1.0,0.27
+ImageNet ViT-B/16,red-green,0.926,0.6166,0.65,0.28
+ImageNet ViT-B/16,yellow-blue,0.5295,0.447,0.155,0.115
+ImageNet ViT-B/16,monochromat,0.2165,0.2165,0.06,0.06
+CLIP RN50,trichromat,1.0,0.8409,,
+CLIP RN50,red-green,0.9859,0.8754,,
+CLIP RN50,yellow-blue,0.9562,0.8506,,
+CLIP RN50,monochromat,0.9926,0.9926,,
+CLIP ViT-B/16,trichromat,1.0,0.7853,,
+CLIP ViT-B/16,red-green,0.9851,0.8367,,
+CLIP ViT-B/16,yellow-blue,0.7673,0.6641,,
+CLIP ViT-B/16,monochromat,0.5683,0.5683,,
