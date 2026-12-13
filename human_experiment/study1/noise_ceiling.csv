@@ -1,0 +1,5 @@
+measure,lower_bound,upper_bound
+emotion,0.938,0.9457
+confusion,0.6879,0.7299
+image_correct,0.5707,0.6375
+agreement_majority,0.5541,0.6234
