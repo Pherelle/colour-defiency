@@ -1,7 +1,0 @@
-layer,condition,dim,accuracy,acc_std,f1_macro
-early,trichromat,768,0.433,0.008,0.428
-intermediate,trichromat,768,0.46,0.008,0.457
-late,trichromat,768,0.44,0.018,0.437
-early,red-green,768,0.486,0.017,0.482
-intermediate,red-green,768,0.55,0.009,0.548
-late,red-green,768,0.521,0.012,0.519

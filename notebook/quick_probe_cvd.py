@@ -1,4 +1,4 @@
-# Quick check before the meeting: do the monochromat networks recover when they get GREY images?
+# Quick check before the meeting: do the monochromat networks recover when they get GRAY images?
 # Uses the features already saved by notebook 16 (features_layers_v2/cvdinput). 5-fold CV for speed.
 # Run in a terminal while notebook 16 continues:   python quick_probe_cvd.py
 from pathlib import Path
@@ -13,7 +13,7 @@ FEAT_DIR = PROJECT_DIR / "features_layers_v2" / "cvdinput"
 OUT = PROJECT_DIR / "results" / "layerwise_v2" / "quick_probe_cvdinput.csv"
 OUT.parent.mkdir(parents=True, exist_ok=True)
 
-# Earlier results with COLOUR input (notebooks 04/05/15), same readout, for comparison
+# Earlier results with COLOR input (notebooks 04/05/15), same readout, for comparison
 OLD = {("imagenet_vit_b16", "b12_cls"): {"trichromat": 0.546, "monochromat": 0.438},
        ("imagenet_resnet50", "layer4"): {"trichromat": 0.526, "monochromat": 0.525},
        ("clip_RN50", "emb"): {"trichromat": 0.534, "monochromat": 0.540},
