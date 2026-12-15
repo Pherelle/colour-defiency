@@ -62,14 +62,19 @@ however, is a hard dependency of the human-comparison study for the final-layer 
 5.10; the layer-wise comparison in that same study uses a separate file, assembled by notebook 11),
 so the notebook itself is kept and documented rather than removed.
 
-Slow steps (feature/checkpoint loading over 10,000 images for up to 16 networks): notebooks 03, 04,
-05, 07, 12, 14, 16. Notebook 11's out-of-fold extraction loop is of similar cost, but its 64 output
-files are already committed under `results/layerwise_oof_parts/`, so the notebook skips the
-computation and only verifies that those files are complete. A GPU is recommended for the slow
-notebooks; all of them fall back to CPU otherwise.
+Slow steps (feature/checkpoint loading or classifier training over 10,000 images for up to 16
+networks): notebooks 03, 04, 05, 07, 08, 10, 12, 14, 15, 16. Notebook 11's out-of-fold extraction
+loop is of similar cost, but its 64 output files are already committed under
+`results/layerwise_oof_parts/`, so the notebook skips the computation and only verifies that those
+files are complete. On a CPU-only machine, a single classifier-training cell over 12 to 16 networks
+(notebooks 04, 08, 10, 15, 16) can take 15 minutes to well over 30 minutes; a GPU is recommended for
+all the slow notebooks above.
 
 ## Requirements and installation
 
+- This repository uses Git LFS for `results/layerwise_oof_proba.npz`. Install Git LFS
+  (https://git-lfs.com) before cloning, or run `git lfs pull` after cloning if the file
+  shows up as a small pointer file instead of its full size.
 - Python 3.10 (tested with 3.10.22).
 - Install the exact package versions used for this project:
 
@@ -151,7 +156,9 @@ Run in this order:
 3. Notebooks 04 and 05 feed most later notebooks (06 to 16) through their cached features; run them
    before 06-16.
 4. Notebooks 06 to 17 can then be run in any order, respecting the inputs listed in each notebook's
-   first cell.
+   first cell. One exception: notebook 04's last figure reuses `results/happy_test/per_emotion_colour_effect_16.csv`,
+   written by notebook 08; if notebook 08 has not run yet, that one cell prints a message and skips
+   the figure instead of failing, and the rest of notebook 04 is unaffected.
 
 All random sampling uses a fixed seed (42), except the RSA-versus-CKA subset stability check in
 notebook 13, which uses three seeds (42, 43, 44) to confirm the result does not depend on which
@@ -173,6 +180,9 @@ collected via Google Sheets) comparing human participants with the 16 networks o
 - The layer-wise comparison (section 8 of the notebook) reads `results/layerwise_oof_proba.npz`, the
   per-layer out-of-fold probabilities for all 16 networks. This file is assembled, from the
   per-network, per-layer arrays committed under `results/layerwise_oof_parts/`, by notebook 11.
+- The final-layer comparison reads `results/confidence/oof_predictions_16.npz`, the final-layer
+  out-of-fold probabilities for all 16 networks. Unlike `layerwise_oof_proba.npz`, this file is not
+  committed to the repository; run notebook 15 first to produce it.
 
 ## Thesis figures
 
