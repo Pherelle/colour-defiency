@@ -1,4 +1,4 @@
-# Color Deficiency in Artificial Neural Networks
+# Colour Deficiency in Artificial Neural Networks
 
 Master's thesis, Justus-Liebig-Universitat Giessen, 2026.
 
@@ -14,7 +14,7 @@ compares the networks' errors with those of human observers on the same images.
 
 ## Repository structure
 
-- `notebook/` - the 18 numbered analysis notebooks and one standalone script, run in order (see below).
+- `notebook/` - the 17 numbered analysis notebooks and one standalone script, run in order (see below).
 - `data/` - the dataset manifest built by notebook 01 (`dataset_manifest.csv`); the raw AffectNet-HQ
   images are not stored here (see Data below).
 - `Model/` - the 16 (+2) model checkpoints, not included in this repository (see Model checkpoints below).
@@ -38,12 +38,12 @@ inputs, outputs, and thesis section in full.
 | # | Notebook | What it does | Main outputs | Thesis section |
 |---|---|---|---|---|
 | 01 | `01_dataset_construction` | Downloads AffectNet-HQ, filters to 5 emotions, builds the balanced image set and manifest. | `data/dataset_manifest.csv`, `emotion_dataset/` | Methods 4.2; Results 5.1.1 |
-| 02 | `02_colour_condition_images` | Renders the 500-image RSA subset in all 4 color conditions (CIELAB channel neutralization). | `emotion_dataset_conditions/` | Methods 4.3; Results 5.1.2 |
+| 02 | `02_colour_condition_images` | Renders the 500-image RSA subset in all 4 color conditions (CIELAB channel collapsing). | `emotion_dataset_conditions/` | Methods 4.3; Results 5.1.2 |
 | 03 | `03_rsa_emotion_structure` | Extracts features for 12 networks (ResNet-50 + 8 CLIP) and runs representational similarity analysis (RSA). | `features/*.pkl`, `results/rsa_12/` | Methods 4.4, 4.5.3; Results 5.4 |
 | 04 | `04_linear_probing_final_layer` | Linear probe on the final-layer features of 12 networks. | `features_probe/*.npz`, `results/probing/` | Methods 4.5.1; Results 5.2 |
 | 05 | `05_layerwise_probing_imagenet` | Linear probe at 4 depths of ImageNet ResNet-50 and ViT-B/16, with McNemar tests. | `features_probe_layers/*.npz`, `results/probing_layers/` | Methods 4.5.2; Results 5.3 (5.3.1) |
 | 06 | `06_zero_shot_clip` | Zero-shot emotion classification with the 8 CLIP networks (no classifier trained). | `results/zeroshot/` | Methods 4.5.4; Results 5.5 |
-| 07 | `07_layerwise_probing_clip` | Linear probe at 4 depths of CLIP RN50/ViT-B-16, with McNemar tests. | `results/probing_layers/*clip*` | Methods 4.5.2; Results 5.3 (5.3.2) |
+| 07 | `07_layerwise_probing_clip` | Linear probe at 4 depths of CLIP ResNet-50 and ViT-B/16, with McNemar tests. | `results/probing_layers/*clip*` | Methods 4.5.2; Results 5.3 (5.3.2) |
 | 08 | `08_per_emotion_colour_effect` | Tests whether color still matters for the easiest emotion (happy), for all 16 networks. | `results/happy_test/` | Methods 4.5.6; Results 5.7 |
 | 09 | `09_network_similarity_cka` | Linear CKA similarity between all 16 networks, plus robustness checks. | `results/network_similarity/` | Methods 4.5.5; Results 5.6 |
 | 10 | `10_consistent_errors` | Finds images most of the 16 networks misclassify the same way. | `results/consistent_errors/` | Methods 4.5.8; Results 5.9 |
@@ -94,7 +94,7 @@ Neither the dataset images nor the model checkpoints are included in this reposi
 license reasons.
 
 - **Dataset**: AffectNet-HQ (`Piro17/affectnethq`), a third-party copy of AffectNet (Mollahosseini et
-  al., 2017), loaded from Hugging Face. Notebook 01 downloads and caches it automatically; no manual
+  al., 2019), loaded from Hugging Face. Notebook 01 downloads and caches it automatically; no manual
   download is needed. It builds `data/dataset_manifest.csv` and exports the working image set to
   `emotion_dataset/`; every later notebook reads these two outputs, not the raw Hugging Face dataset.
 - **Model checkpoints**: the 16 checkpoints (plus two second training runs of the ImageNet ViT-B/16,
